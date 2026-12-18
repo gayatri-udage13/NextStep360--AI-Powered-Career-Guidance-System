@@ -1,0 +1,8 @@
+Flask>=2.0
+python-dotenv
+openai>=1.0.0
+pymongo
+flask-bcrypt
+requests
+beautifulsoup4
+lxml
